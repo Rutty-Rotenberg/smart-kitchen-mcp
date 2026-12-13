@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "smart-kitchen": {
+      "command": "C:/path/to/smart-kitchen/.venv/Scripts/python.exe",
+      "args": ["C:/path/to/smart-kitchen/server.py"]
+    }
+  }
+}
+
